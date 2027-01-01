@@ -1,0 +1,6 @@
+Supplier: Example Repair Workshop
+Invoice # EX-22
+Date: 2027-01-07
+Line total: 40.00 EUR
+Line total: 60.00 EUR
+Total: 120.00 EUR
