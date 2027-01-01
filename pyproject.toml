@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "invoicelens-agent"
+version = "0.1.0"
+description = "Offline, review-first invoice and receipt triage"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "InvoiceLens contributors"}]
+dependencies = []
+
+[project.optional-dependencies]
+pdf = ["pypdf>=4,<7"]
+
+[project.scripts]
+invoicelens = "invoicelens.cli:main"
+invoicelens-gui = "invoicelens.gui:main"
+
+[tool.setuptools.packages.find]
+include = ["invoicelens*"]
