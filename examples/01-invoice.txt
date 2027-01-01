@@ -1,0 +1,6 @@
+Supplier: Northwind Paper Studio
+Invoice # INV-1042
+Date: 2027-01-05
+Line total: 800.00 USD
+Line total: 200.00 USD
+Total: 1000.00 USD
